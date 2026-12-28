@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight, Check, Mail } from 'lucide-react'
+import { ArrowRight, Check, Mail, UserRound } from 'lucide-react'
 import SmartImage from '../components/SmartImage'
 import DotGrid from '../components/DotGrid'
-import { GithubIcon, LinkedinIcon } from '../components/BrandIcons'
-import { contactEmail, team } from '../data/siteData'
+import { LinkedinIcon } from '../components/BrandIcons'
+import { team } from '../data/siteData'
 
 const gridBg =
   'bg-[linear-gradient(rgba(255,255,255,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.06)_1px,transparent_1px)] [background-size:28px_28px]'
@@ -51,14 +51,14 @@ function useInView(ref, threshold = 0.2) {
 // see everything in place straight away.
 const slide = 'transition-all duration-1000 ease-out motion-reduce:translate-x-0 motion-reduce:opacity-100 motion-reduce:transition-none'
 
-function Member({ member, reverse }) {
+export function Member({ member, reverse }) {
   const ref = useRef(null)
   const inView = useInView(ref)
   // The photo slides in from its own side, the details from the other
   const photoFrom = reverse ? 'translate-x-12' : '-translate-x-12'
   const detailsFrom = reverse ? '-translate-x-12' : 'translate-x-12'
   const socials = [
-    { href: member.links.github, label: 'GitHub', Icon: GithubIcon },
+    { href: member.links.portfolio, label: 'Portfolio', Icon: UserRound },
     { href: member.links.linkedin, label: 'LinkedIn', Icon: LinkedinIcon },
     { href: member.links.email, label: 'Email', Icon: Mail },
   ]
@@ -104,16 +104,28 @@ function Member({ member, reverse }) {
           <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-linear-to-br from-[#1a1a45] to-photo-end shadow-2xl">
             <SmartImage src={member.image} alt={member.name} fallbackLabel={member.image} className="size-full object-cover object-top" />
             <div className="absolute inset-x-0 bottom-0 flex justify-center gap-3 bg-linear-to-t from-black/60 to-transparent pt-16 pb-5">
-              {socials.map(({ href, label, Icon }) => (
-                <a
-                  key={label}
-                  href={href}
-                  aria-label={`${member.name} on ${label}`}
-                  className="flex size-9 items-center justify-center rounded-lg border border-white/20 bg-black/50 text-white backdrop-blur transition-colors hover:bg-brand"
-                >
-                  <Icon className="size-4.5" />
-                </a>
-              ))}
+              {/* Links inside the site (like the email icon, which opens the Contact page) use Link */}
+              {socials.map(({ href, label, Icon }) => {
+                const iconClass =
+                  'flex size-9 items-center justify-center rounded-lg border border-white/20 bg-black/50 text-white backdrop-blur transition-colors hover:bg-violet'
+                const ariaLabel =
+                  label === 'Email' ? `Contact ${member.name}` : label === 'Portfolio' ? `${member.name}'s portfolio` : `${member.name} on ${label}`
+                return href.startsWith('/') ? (
+                  <Link key={label} to={href} aria-label={ariaLabel} className={iconClass}>
+                    <Icon className="size-4.5" />
+                  </Link>
+                ) : (
+                  <a
+                    key={label}
+                    href={href}
+                    aria-label={ariaLabel}
+                    className={iconClass}
+                    {...(href.startsWith('http') && { target: '_blank', rel: 'noopener noreferrer' })}
+                  >
+                    <Icon className="size-4.5" />
+                  </a>
+                )
+              })}
             </div>
           </div>
         </div>
@@ -180,7 +192,7 @@ export default function Portfolio() {
             Meet Our <span className="font-serif font-normal italic text-violet-bright">Team</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-xl text-fg-muted">
-            A dynamic duo combining technical expertise with creative excellence to deliver outstanding results.
+            Two minds, one mission: helping your business stand out online.
           </p>
         </header>
 
@@ -209,13 +221,15 @@ export default function Portfolio() {
             <div className="flex flex-col gap-3 lg:items-end">
               <Link
                 to="/contact"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-linear-to-r from-brand to-violet px-8 py-3.5 font-medium text-white shadow-lg shadow-violet/30 transition hover:shadow-violet/50"
+                className="group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full bg-linear-to-r from-brand to-violet px-8 py-3.5 font-medium text-white shadow-lg shadow-violet/30 ring-1 ring-white/15 transition hover:-translate-y-0.5 hover:shadow-xl hover:shadow-violet/60 motion-reduce:hover:translate-y-0"
               >
-                Start a Conversation <ArrowRight className="size-4" />
+                {/* Same hover as "Discuss Your Project": lift, glow, arrow nudge and one light sweep */}
+                Start a Conversation <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
+                <span
+                  aria-hidden="true"
+                  className="absolute inset-y-0 -left-[60%] w-1/2 -skew-x-12 bg-linear-to-r from-transparent via-white/50 to-transparent group-hover:left-[130%] group-hover:transition-[left] group-hover:duration-700 group-hover:ease-out motion-reduce:hidden"
+                />
               </Link>
-              <a href={`mailto:${contactEmail}`} className="inline-flex items-center justify-center gap-2 text-sm text-fg-muted hover:text-fg">
-                <Mail className="size-4" /> or email {contactEmail}
-              </a>
             </div>
           </div>
         </section>

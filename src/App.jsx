@@ -11,10 +11,13 @@ import Contact from './pages/Contact'
 import PortfolioIdeas from './pages/PortfolioIdeas'
 import CtaIdeas from './pages/CtaIdeas'
 import TeamHeaderIdeas from './pages/TeamHeaderIdeas'
+import TeamRolesIdeas from './pages/TeamRolesIdeas'
+import PortfolioIconIdeas from './pages/PortfolioIconIdeas'
 import PortfolioExtras from './pages/PortfolioExtras'
 import BackgroundIdeas from './pages/BackgroundIdeas'
 import ContactIdeas from './pages/ContactIdeas'
 import FooterIdeas from './pages/FooterIdeas'
+import FooterPagesIdeas from './pages/FooterPagesIdeas'
 import RecentWorkIdeas from './pages/RecentWorkIdeas'
 import ClientsSayIdeas from './pages/ClientsSayIdeas'
 import NavbarIdeas from './pages/NavbarIdeas'
@@ -57,10 +60,13 @@ export default function App() {
           <Route path="/portfolio-ideas" element={<PortfolioIdeas />} />
           <Route path="/cta-ideas" element={<CtaIdeas />} />
           <Route path="/team-header-ideas" element={<TeamHeaderIdeas />} />
+          <Route path="/team-roles-ideas" element={<TeamRolesIdeas />} />
+          <Route path="/portfolio-icon-ideas" element={<PortfolioIconIdeas />} />
           <Route path="/portfolio-extras" element={<PortfolioExtras />} />
           <Route path="/background-ideas" element={<BackgroundIdeas />} />
           <Route path="/contact-ideas" element={<ContactIdeas />} />
           <Route path="/footer-ideas" element={<FooterIdeas />} />
+          <Route path="/footer-pages-ideas" element={<FooterPagesIdeas />} />
           <Route path="/recent-work-ideas" element={<RecentWorkIdeas />} />
           <Route path="/clients-say-ideas" element={<ClientsSayIdeas />} />
           <Route path="/navbar-ideas" element={<NavbarIdeas />} />

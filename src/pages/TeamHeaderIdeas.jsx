@@ -4,7 +4,7 @@ import { projects, team } from '../data/siteData'
 // Preview page for the "Meet Our Team" header on the Portfolio page. Not linked in the nav: visit /team-header-ideas.
 // Every idea uses the current subtitle.
 
-const subtitle = 'A dynamic duo combining technical expertise with creative excellence to deliver outstanding results.'
+const subtitle = 'Two minds, one mission: helping your business stand out online.'
 const label = 'text-sm font-semibold tracking-widest text-violet-bright uppercase'
 const accent = 'font-serif font-normal italic text-violet-bright'
 const outline = 'rounded-3xl bg-linear-135 from-brand via-violet to-pink-500 p-px'

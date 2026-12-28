@@ -3,9 +3,9 @@ import { CircuitBoard, Code, Rocket, Search } from 'lucide-react'
 
 const steps = [
   { icon: Search, title: 'Discover', text: 'We learn your goals, users and must-haves in a free consultation.' },
-  { icon: CircuitBoard, title: 'Design', text: 'Wireframes and a clickable design you approve before we build.' },
-  { icon: Code, title: 'Develop', text: 'Weekly demos so you see real progress and can steer early.' },
-  { icon: Rocket, title: 'Deploy', text: 'Launch with monitoring and automated backups, then ongoing support.' },
+  { icon: CircuitBoard, title: 'Design', text: 'Sketches and a clickable design you approve before we build.' },
+  { icon: Code, title: 'Develop', text: 'Weekly check-ins so you can see your site come together.' },
+  { icon: Rocket, title: 'Deploy', text: 'We launch your site, keep it running smoothly and provide ongoing support.' },
 ]
 
 const STEP_MS = 6000

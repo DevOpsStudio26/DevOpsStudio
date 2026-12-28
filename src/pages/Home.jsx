@@ -33,17 +33,26 @@ export default function Home() {
               digital world.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
+              {/* Same hover as "Discuss Your Project": they lift, glow and a light sweeps across once */}
               <Link
                 to="/contact"
-                className="inline-flex items-center gap-2 rounded-lg bg-linear-to-r from-brand to-violet px-8 py-3 text-white shadow-lg shadow-brand/40 transition hover:shadow-violet/50"
+                className="group relative inline-flex items-center gap-2 overflow-hidden rounded-lg bg-linear-to-r from-brand to-violet px-8 py-3 text-white shadow-lg shadow-brand/40 ring-1 ring-white/15 transition hover:-translate-y-0.5 hover:shadow-xl hover:shadow-violet/60 motion-reduce:hover:translate-y-0"
               >
-                Start Your Project <ArrowRight className="size-4" />
+                Start Your Project <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
+                <span
+                  aria-hidden="true"
+                  className="absolute inset-y-0 -left-[60%] w-1/2 -skew-x-12 bg-linear-to-r from-transparent via-white/50 to-transparent group-hover:left-[130%] group-hover:transition-[left] group-hover:duration-700 group-hover:ease-out motion-reduce:hidden"
+                />
               </Link>
               <Link
                 to="/projects"
-                className="inline-flex items-center rounded-lg border border-white/30 px-8 py-3 text-white transition hover:bg-white/10"
+                className="group relative inline-flex items-center overflow-hidden rounded-lg border border-white/30 px-8 py-3 text-white transition hover:-translate-y-0.5 hover:border-white/60 hover:bg-white/10 hover:shadow-xl hover:shadow-violet/30 motion-reduce:hover:translate-y-0"
               >
                 View Our Work
+                <span
+                  aria-hidden="true"
+                  className="absolute inset-y-0 -left-[60%] w-1/2 -skew-x-12 bg-linear-to-r from-transparent via-white/25 to-transparent group-hover:left-[130%] group-hover:transition-[left] group-hover:duration-700 group-hover:ease-out motion-reduce:hidden"
+                />
               </Link>
             </div>
           </div>
@@ -105,9 +114,14 @@ export default function Home() {
           <div className="mt-10 text-center">
             <Link
               to="/projects"
-              className="inline-flex items-center gap-2 rounded-full bg-linear-to-r from-brand to-violet px-6 py-3 font-medium text-white shadow-lg shadow-violet/30 transition hover:shadow-violet/50"
+              className="group relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-linear-to-r from-brand to-violet px-6 py-3 font-medium text-white shadow-lg shadow-violet/30 ring-1 ring-white/15 transition hover:-translate-y-0.5 hover:shadow-xl hover:shadow-violet/60 motion-reduce:hover:translate-y-0"
             >
-              See all projects <ArrowRight className="size-4" />
+              {/* Same hover as "Discuss Your Project": lift, glow, arrow nudge and one light sweep */}
+              See all projects <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
+              <span
+                aria-hidden="true"
+                className="absolute inset-y-0 -left-[60%] w-1/2 -skew-x-12 bg-linear-to-r from-transparent via-white/50 to-transparent group-hover:left-[130%] group-hover:transition-[left] group-hover:duration-700 group-hover:ease-out motion-reduce:hidden"
+              />
             </Link>
           </div>
         </div>

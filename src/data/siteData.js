@@ -8,6 +8,7 @@ import bettingOnTheRacesImage from '../assets/betting_on_the_races.png'
 import theGoatImage from '../assets/halo_background.png'
 import diceGameImage from '../assets/dice_rolling_simulator.png'
 import gameCollectionManagerImage from '../assets/game_collection_manager_terminal.png'
+import gameCollectionManagerWebImage from '../assets/game_collection_manager.png'
 
 // Images stored in src/assets are imported so Vite can bundle and resolve them.
 
@@ -88,11 +89,12 @@ export const projects = [
     image: bradsBeesImage,
     description: 'Professional bee remover and locally harvested honey business website.',
     tags: ['Django', 'HTML', 'CSS'],
-    url: 'https://brads-bees-production.up.railway.app/',
+    url: 'https://bradsbees.org/',
   },
   {
     title: 'Betting on the Races',
     category: 'Web Development',
+    game: 3, // shows only under Games on the Projects page; the number is its place in that list
     year: 2025,
     image: bettingOnTheRacesImage,
     description:
@@ -111,8 +113,19 @@ export const projects = [
     url: 'https://goat-project-production.up.railway.app',
   },
   {
+    title: 'Game Collection Manager',
+    category: 'Web Development',
+    year: 2026,
+    image: gameCollectionManagerWebImage,
+    description:
+      'Game Collection Manager is a full-stack web app designed to help users manage their personal video game library. Users can add new games, view their collection, update information, and remove games they no longer own.',
+    tags: ['React', 'HTML', 'CSS'],
+    url: 'https://game-collection-manager-production.up.railway.app/',
+  },
+  {
     title: 'Dice Game (Terminal)',
     category: 'App Development',
+    game: 2, // shows only under Games on the Projects page; the number is its place in that list
     year: 2025,
     image: diceGameImage,
     description:
@@ -125,6 +138,7 @@ export const projects = [
   {
     title: 'Game Collection Manager (Terminal)',
     category: 'App Development',
+    game: 1, // shows only under Games on the Projects page; the number is its place in that list
     year: 2025,
     image: gameCollectionManagerImage,
     description:
@@ -139,38 +153,38 @@ export const projects = [
 export const team = [
   {
     name: 'Tyler Farrell',
-    role: 'Co-Founder & Lead Developer',
+    role: 'Co-Founder & Frontend Lead',
     image: tylerImage,
-    bio: 'Full-stack developer with 5+ years of experience in building scalable web applications. Passionate about clean code and modern web technologies.',
-    skills: ['React', 'Node.js', 'TypeScript', 'Python', 'AWS', 'Docker', 'PostgreSQL', 'GraphQL'],
+    bio: 'Full-stack developer who focuses on the front end: the pages, design and everything clients see and click. Passionate about clean code and sites that look great on every screen.',
+    skills: ['React', 'Tailwind CSS', 'JavaScript', 'Java', 'UI/UX Design', 'Figma', 'Responsive Design', 'Motion Design', 'Accessibility'],
     // Only list things a customer could check. Notable projects should match the Projects page.
     achievements: [
       'Co-founded DevOps Studio',
-      `Built ${projects.length} websites and apps for clients and personal projects`,
-      'Builds with Django, React, Python and Java',
+      'Leads the look and feel of every DevOps Studio site',
+      'Builds with React, Tailwind CSS and JavaScript',
     ],
     notableProjects: [
-      'Veterans of Foreign Wars Post 4488 website',
-      "TJ's Trading Post marketplace",
-      "Sportsman's Journal hunting and fishing log",
+      'Veterans of Foreign Wars Post 4488',
+      "TJ's Trading Post Marketplace",
+      "Sportsman's Journal",
     ],
-    links: { github: '#', linkedin: '#', email: `mailto:${contactEmail}` },
+    links: { portfolio: 'https://tylerfarrellsportfolio.com/', linkedin: 'https://www.linkedin.com/in/tyler-farrell-9233a8329', email: '/contact' },
   },
   {
     name: 'Blair Farrell',
-    role: 'Co-Founder & Creative Director',
+    role: 'Co-Founder & Backend Lead',
     image: blairImage,
-    bio: 'UI/UX designer and frontend developer specializing in creating beautiful, user-friendly interfaces. Expert in modern design systems and user experience.',
-    skills: ['UI/UX Design', 'React', 'Tailwind CSS', 'Figma', 'Adobe Creative Suite', 'Motion Design', 'Brand Identity', 'User Research'],
+    bio: 'Full-stack developer who focuses on the back end: the servers, databases and behind-the-scenes systems that keep every site fast, secure and reliable.',
+    skills: ['Python', 'Django', 'JavaScript', 'Cloudflare', 'Railway', 'Java', 'Apex', 'SQL', 'SOQL', 'PowerShell'],
     achievements: [
       'Co-founded DevOps Studio',
-      'Leads the look and feel of every DevOps Studio site',
-      'Designs with Figma and Tailwind CSS',
+      'Leads the back end of every DevOps Studio site',
+      'Builds the behind-the-scenes systems that power every site',
     ],
     // TODO: add Blair's other 2 notable projects.
     notableProjects: [
-      'Veterans of Foreign Wars Post 4488 website',
+      'Veterans of Foreign Wars Post 4488',
     ],
-    links: { github: '#', linkedin: '#', email: `mailto:${contactEmail}` },
+    links: { portfolio: '#', linkedin: '#', email: '/contact' },
   },
 ]

@@ -155,7 +155,7 @@ export default function BentoServices() {
       <SpotlightCard className="md:row-span-2">
         <IconBox icon={Smartphone} />
         <h3 className="mt-4 text-xl font-semibold">App Development</h3>
-        <p className="mt-2 text-fg-muted">Native and cross-platform apps for iOS and Android.</p>
+        <p className="mt-2 text-fg-muted">Custom and cross-platform apps for iOS and Android.</p>
         <div ref={appRef} className="mx-auto mt-8 w-36 rounded-[1.75rem] border-4 border-elevated bg-bg p-3" aria-hidden="true">
           <div className="mx-auto mb-3 h-1.5 w-10 rounded-full bg-elevated" />
           {/* The screen shows the top of a longer page that scrolls */}

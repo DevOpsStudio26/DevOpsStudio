@@ -1,7 +1,7 @@
 import ProcessTimeline from './ProcessTimeline'
 
 const blurb =
-  'We follow a collaborative, transparent process that keeps you involved at every step. From initial consultation to final deployment and beyond, we ensure clear communication, regular updates, and a focus on delivering exactly what you need.'
+  'We follow a collaborative, transparent process that keeps you involved at every step. We ensure clear communication, regular updates, and a focus on delivering exactly what you need.'
 
 // "Our Approach" on the About page.
 // variant="band" (default): a dark band with a faint grid and a purple glow. theme-dark keeps it, and the

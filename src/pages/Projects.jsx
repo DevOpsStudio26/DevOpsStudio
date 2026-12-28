@@ -9,10 +9,12 @@ import Reveal from '../components/Reveal'
 import { projects } from '../data/siteData'
 import { HomeStyle } from './ProjectsHeroIdeas'
 
+// Same counts as the filter tabs: games have a `game` number in siteData and only count as Games
 const stats = [
   [projects.length, 'Projects'],
-  [projects.filter((p) => p.category === 'Web Development').length, 'Websites'],
-  [projects.filter((p) => p.category === 'App Development').length, 'Apps'],
+  [projects.filter((p) => p.category === 'Web Development' && !p.game).length, 'Websites'],
+  [projects.filter((p) => p.game).length, 'Games'],
+  [projects.filter((p) => p.category === 'App Development' && !p.game).length, 'Apps'],
 ]
 
 // Screenshot-wall hero, then stats, filters, search and cards for everything.
@@ -44,10 +46,10 @@ export default function Projects() {
             <p className="mt-3 text-fg-muted">Search by name, or filter by type. Click any project for details.</p>
           </Reveal>
           {/* Stat boxes with the same gradient outline and glow as the filter and search below */}
-          <Reveal from="right" delay={150} className="grid grid-cols-3 gap-3">
+          <Reveal from="right" delay={150} className="grid grid-cols-4 gap-2 sm:gap-3">
             {stats.map(([n, label]) => (
               <div key={label} className="rounded-xl bg-linear-135 from-brand via-violet to-pink-500 p-px shadow-lg shadow-violet/10">
-                <div className="h-full rounded-[calc(0.75rem-1px)] bg-bg px-4 py-3 text-center">
+                <div className="h-full rounded-[calc(0.75rem-1px)] bg-bg px-2 py-3 text-center sm:px-4">
                   <div className="text-2xl font-bold">{n}</div>
                   <div className="text-xs text-fg-muted">{label}</div>
                 </div>
@@ -61,7 +63,7 @@ export default function Projects() {
         {/* The closing line, then the button, rise in at the bottom */}
         <div className="mt-20 text-center">
           <Reveal>
-            <p className="text-fg-muted">These are just a few examples of our work. We have many more projects under NDA.</p>
+            <p className="text-fg-muted">Have something in mind? Let's build it together.</p>
           </Reveal>
           <Reveal delay={200}>
           {/* Same gradient button as the rest of the site; on hover it lifts, glows and the arrow nudges right */}

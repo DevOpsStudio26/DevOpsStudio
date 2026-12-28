@@ -39,7 +39,7 @@ const services = [
   {
     icon: Smartphone,
     title: 'App Development',
-    text: 'Native and cross-platform apps for iOS and Android.',
+    text: 'Custom and cross-platform apps for iOS and Android.',
     includes: ['iOS and Android', 'Clean, simple screens', 'App store setup', 'Updates after launch'],
     time: '4–8 weeks',
     price: 'From $___',

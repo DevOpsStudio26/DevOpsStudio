@@ -43,7 +43,7 @@ export default function ProjectsHero({ onSeeAll }) {
           Things we&apos;ve built
         </h1>
         <p className="mx-auto mt-5 max-w-xl text-lg text-white/80">
-          Real work for real clients: shops, clubs, games and more.
+          Real work for real clients: websites, shops, games and more.
         </p>
         <div className="mt-8 flex justify-center">
           <button

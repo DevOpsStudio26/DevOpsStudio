@@ -101,7 +101,7 @@ function HeroDemo({ effect }) {
           </h3>
         </In>
         <In {...part(2)}>
-          <p className="mx-auto mt-5 max-w-xl text-lg text-white/80">Real work for real clients: shops, clubs, games and more.</p>
+          <p className="mx-auto mt-5 max-w-xl text-lg text-white/80">Real work for real clients: websites, shops, games and more.</p>
         </In>
         <In {...part(3)} className="mt-8 flex justify-center">
           <span className="relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-linear-to-r from-brand to-violet px-8 py-3.5 font-medium text-white shadow-lg shadow-violet/40 ring-1 ring-white/15">
@@ -198,7 +198,7 @@ function CtaReveal() {
   return (
     <div className="px-6 py-14 text-center">
       <Reveal>
-        <p className="text-fg-muted">These are just a few examples of our work. We have many more projects under NDA.</p>
+        <p className="text-fg-muted">Have something in mind? Let's build it together.</p>
       </Reveal>
       <Reveal delay={200}>
         <span className="mt-6 inline-flex items-center gap-2 rounded-full bg-linear-to-r from-brand to-violet px-8 py-3 font-medium text-white shadow-lg shadow-violet/30">

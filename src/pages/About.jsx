@@ -43,12 +43,12 @@ const values = [
   },
   {
     icon: Zap,
-    title: 'Innovation',
-    text: 'We stay ahead of technology trends to provide cutting-edge solutions that give you a competitive advantage.',
+    title: 'Speed & Efficiency',
+    text: 'Sites that load fast on any device, with automation that saves you time every day.',
     practice: [
-      'Fast, mobile-first sites',
+      'Fast sites built for every screen',
       'Automation that saves you time',
-      'Only new tech that helps you, never tech for show',
+      'Modern tools that solve real problems',
     ],
   },
   {

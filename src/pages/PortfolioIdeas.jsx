@@ -1,7 +1,7 @@
 import { useState } from 'react'
-import { Award, Briefcase, Check, Code, Mail } from 'lucide-react'
+import { Award, Briefcase, Check, Code, Mail, UserRound } from 'lucide-react'
 import SmartImage from '../components/SmartImage'
-import { GithubIcon, LinkedinIcon } from '../components/BrandIcons'
+import { LinkedinIcon } from '../components/BrandIcons'
 import { team } from '../data/siteData'
 
 // Preview page for the look of the team section on the Portfolio page. Not linked in the nav: visit /portfolio-ideas.
@@ -19,7 +19,7 @@ const sections = [
 
 function socialsFor(member) {
   return [
-    { href: member.links.github, label: 'GitHub', Icon: GithubIcon },
+    { href: member.links.portfolio, label: 'Portfolio', Icon: UserRound },
     { href: member.links.linkedin, label: 'LinkedIn', Icon: LinkedinIcon },
     { href: member.links.email, label: 'Email', Icon: Mail },
   ]
